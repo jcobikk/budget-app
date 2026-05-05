@@ -31,12 +31,13 @@ Projekt stworzony w celu nauki Pythona, SQL oraz pracy z Git i GitHub.
 
 ## Struktura projektu
 
+```
 budget-app/
 │
 ├── main.py        # główny plik aplikacji
 ├── budget.db      # baza danych (tworzy się automatycznie)
-└── README.md
-
+├── README.md
+```
 ## Czego się nauczyłem w tym projekcie
 
 - pracy z bazą danych SQLite
